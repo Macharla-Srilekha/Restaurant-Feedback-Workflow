@@ -1,0 +1,54 @@
+{
+  "name": "My workflow 2",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Restaurant Customer Feedback Form",
+        "formDescription": "Please fill this form to share your feedback about our restaurant.\n",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Name"
+            },
+            {
+              "fieldLabel": "Email",
+              "fieldType": "email"
+            },
+            {
+              "fieldLabel": "Rating",
+              "fieldType": "number"
+            },
+            {
+              "fieldLabel": "Feedback"
+            }
+          ]
+        },
+        "options": {
+          "ignoreBots": false
+        }
+      },
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.5,
+      "position": [
+        0,
+        0
+      ],
+      "id": "b03125cb-69ab-439f-a135-a1ab81a48fda",
+      "name": "On form submission",
+      "webhookId": "e493f836-01c8-42b4-a8b6-786831aec953"
+    }
+  ],
+  "pinData": {},
+  "connections": {},
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "availableInMCP": false
+  },
+  "versionId": "ba468b9f-ceac-429b-8d1f-56fb17d5a665",
+  "meta": {
+    "instanceId": "b74ec312a729725182d47caa137308041c45c670a4cd7bd6337c64683b94d530"
+  },
+  "id": "ufxqhCRAc_2axtlEWj3MC",
+  "tags": []
+}
